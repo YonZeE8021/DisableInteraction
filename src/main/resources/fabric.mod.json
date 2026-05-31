@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "disableinteraction",
+	"version": "${version}",
+	"name": "DisableInteraction",
+	"description": "Disable block right-click interactions for configurable blocks",
+	"authors": [
+		"DaHuZhou"
+	],
+	"contact": {
+		"homepage": "https://github.com/",
+		"sources": "https://github.com/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/disableinteraction/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"server": [
+			"com.dahuzhou.DisableInteraction"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
